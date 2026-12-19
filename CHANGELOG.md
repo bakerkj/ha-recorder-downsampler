@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.0.11](https://github.com/bakerkj/ha-recorder-downsampler/compare/v0.0.10...v0.0.11) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#193](https://github.com/bakerkj/ha-recorder-downsampler/issues/193)) ([510aa16](https://github.com/bakerkj/ha-recorder-downsampler/commit/510aa169a2b684f9a60bb0587e12be2a490eb081))
+* **deps:** update dependency uv to v0.13.15 ([#190](https://github.com/bakerkj/ha-recorder-downsampler/issues/190)) ([258cca3](https://github.com/bakerkj/ha-recorder-downsampler/commit/258cca31e447a8ad52ee294e7231cbcebf7ee133))
+* **deps:** update dependency uv to v0.13.16 ([#195](https://github.com/bakerkj/ha-recorder-downsampler/issues/195)) ([306dbcd](https://github.com/bakerkj/ha-recorder-downsampler/commit/306dbcdc912ac43dcf6a307ebe3968ef2ef546d0))
+* **deps:** update dependency uv to v0.14.0 ([#197](https://github.com/bakerkj/ha-recorder-downsampler/issues/197)) ([69ead64](https://github.com/bakerkj/ha-recorder-downsampler/commit/69ead64b9bb62dafcf911d12fd4fbe2eefcc055e))
+* **deps:** update github-actions ([#191](https://github.com/bakerkj/ha-recorder-downsampler/issues/191)) ([4ba1503](https://github.com/bakerkj/ha-recorder-downsampler/commit/4ba15038e8786b1645e2c59405e039398e6f05d7))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#196](https://github.com/bakerkj/ha-recorder-downsampler/issues/196)) ([70cbbbd](https://github.com/bakerkj/ha-recorder-downsampler/commit/70cbbbdaa7e6a5e3613d99c7bdd6bd4d58103662))
+* **deps:** update pre-commit hook astral-sh/ruff-pre-commit to v0.17.8 ([#198](https://github.com/bakerkj/ha-recorder-downsampler/issues/198)) ([dd39d40](https://github.com/bakerkj/ha-recorder-downsampler/commit/dd39d40b3c81f1500bf5c5bf00c3b85e1daf9656))
+* **deps:** update pre-commit hook rbubley/mirrors-prettier to v3.10.3 ([#192](https://github.com/bakerkj/ha-recorder-downsampler/issues/192)) ([6233caf](https://github.com/bakerkj/ha-recorder-downsampler/commit/6233caf2f397e6ba5296b7d3d20926b006835087))
+
 ## [0.0.10](https://github.com/bakerkj/ha-recorder-downsampler/compare/v0.0.9...v0.0.10) (2026-12-11)
 
 
